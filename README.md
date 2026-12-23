@@ -22,6 +22,16 @@ The app shows the name *Kharcha*, Urdu for "expense", on some screens. It covers
 | Login and sign-up | Interface only; no account is checked |
 | Summary tab | Placeholder |
 
+## Interface design
+
+These are the Figma designs the app is built from, not screenshots of the running app. The figures are sample data, and the built screens can differ. For example, the amount is typed into a text field, not on the keypad shown.
+
+<img src="docs/design/home.jpg" alt="Design: Home with monthly spending" height="430">
+<img src="docs/design/add-expense.jpg" alt="Design: Add expense" height="430">
+<img src="docs/design/expenses.jpg" alt="Design: Expenses grouped by day" height="430">
+<img src="docs/design/expense-detail.jpg" alt="Design: Expense detail" height="430">
+<img src="docs/design/budget.jpg" alt="Design: Monthly budget" height="430">
+
 ## Architecture
 
 ```mermaid
